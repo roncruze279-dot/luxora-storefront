@@ -1,0 +1,73 @@
+import React from "react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+
+export default function HomePage() {
+  return (
+    <div className="min-h-screen bg-[#3B2F2F] text-white px-6 py-10 font-serif">
+      <header className="text-center mb-12">
+        <h1 className="text-5xl font-bold text-[#D4AF37]">Luxora Goods</h1>
+        <p className="mt-4 text-lg text-[#E5D4B5]">
+          Curated Luxury. Resold for the Refined.
+        </p>
+      </header>
+
+      <section className="grid md:grid-cols-3 gap-8">
+        <Card className="bg-[#4E3629] border-none">
+          <CardContent className="p-4">
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Product 1"
+              className="rounded-xl mb-4"
+            />
+            <h2 className="text-xl font-semibold text-[#F1E3C2]">
+              Italian Leather Briefcase
+            </h2>
+            <p className="text-[#D4AF37] mt-2">$349</p>
+            <Button className="mt-4 bg-[#D4AF37] text-black hover:bg-[#cba832]">
+              Buy Now
+            </Button>
+          </CardContent>
+        </Card>
+
+        <Card className="bg-[#4E3629] border-none">
+          <CardContent className="p-4">
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Product 2"
+              className="rounded-xl mb-4"
+            />
+            <h2 className="text-xl font-semibold text-[#F1E3C2]">
+              Gold-Plated Fountain Pen
+            </h2>
+            <p className="text-[#D4AF37] mt-2">$129</p>
+            <Button className="mt-4 bg-[#D4AF37] text-black hover:bg-[#cba832]">
+              Buy Now
+            </Button>
+          </CardContent>
+        </Card>
+
+        <Card className="bg-[#4E3629] border-none">
+          <CardContent className="p-4">
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Product 3"
+              className="rounded-xl mb-4"
+            />
+            <h2 className="text-xl font-semibold text-[#F1E3C2]">
+              Heritage Wool Overcoat
+            </h2>
+            <p className="text-[#D4AF37] mt-2">$449</p>
+            <Button className="mt-4 bg-[#D4AF37] text-black hover:bg-[#cba832]">
+              Buy Now
+            </Button>
+          </CardContent>
+        </Card>
+      </section>
+
+      <footer className="mt-16 text-center text-[#B6A382]">
+        © 2025 Luxora Goods. All rights reserved.
+      </footer>
+    </div>
+  );
+}
